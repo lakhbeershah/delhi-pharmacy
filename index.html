@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Delhi's premier online pharmacy. Order genuine medicines, wellness products, and healthcare equipment with fast same-day home delivery across Delhi NCR. Upload prescriptions or order via WhatsApp.">
+    <title>DelhiRx Pharmacy | Same-Day Medicine Home Delivery Delhi NCR</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Link Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Announcement Bar -->
+    <div class="announcement-bar" id="announcementBar">
+        <div class="announcement-track">
+            <span>⚡ Same-Day Express Delivery Across Delhi NCR for orders before 6 PM</span>
+            <span>💊 100% Genuine Medicines Sourced Direct From Certified Distributors</span>
+            <span>🚚 Free Home Delivery on all orders above ₹500</span>
+            <span>📱 Order instantly via WhatsApp: +91 98765 43210</span>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="main-header" id="mainHeader">
+        <div class="header-container">
+            <a href="#" class="logo" id="logoLink">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-house-medical-circle-check"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="brand-name">DelhiRx</span>
+                    <span class="brand-subtext">Pharmacy</span>
+                </div>
+            </a>
+
+            <!-- Search Bar in Header -->
+            <div class="header-search">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" id="globalSearchInput" placeholder="Search medicines, wellness, baby care...">
+                <button type="button" class="search-clear-btn" id="searchClearBtn" style="display: none;">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Nav Links -->
+            <nav class="nav-menu" id="navMenu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#catalog" class="nav-link">Shop Medicines</a>
+                <a href="#upload" class="nav-link">Upload Prescription</a>
+                <a href="#contact" class="nav-link">Find Store</a>
+            </nav>
+
+            <!-- Actions -->
+            <div class="header-actions">
+                <a href="https://wa.me/919876543210?text=Hi%20DelhiRx%20Pharmacy!%20I%20want%20to%20order%20some%20medicines." target="_blank" class="whatsapp-btn-header btn-hover-effect" id="whatsappHeaderBtn">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>Order via WhatsApp</span>
+                </a>
+                <button class="cart-trigger" id="cartTriggerBtn" aria-label="Open Shopping Cart">
+                    <i class="fa-solid fa-shopping-bag"></i>
+                    <span class="cart-badge" id="cartCountBadge">0</span>
+                </button>
+                <button class="mobile-menu-toggle" id="mobileMenuToggleBtn" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Menu -->
+    <div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+    <div class="mobile-nav-drawer" id="mobileNavDrawer">
+        <div class="mobile-nav-header">
+            <span class="mobile-nav-title">Menu</span>
+            <button class="mobile-nav-close" id="mobileNavCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="mobile-nav-links">
+            <a href="#hero" class="mobile-nav-link">Home</a>
+            <a href="#catalog" class="mobile-nav-link">Shop Medicines</a>
+            <a href="#upload" class="mobile-nav-link">Upload Prescription</a>
+            <a href="#contact" class="mobile-nav-link">Find Store</a>
+        </div>
+        <div class="mobile-nav-footer">
+            <a href="https://wa.me/919876543210?text=Hi%20DelhiRx!" target="_blank" class="whatsapp-btn-mobile">
+                <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-bg-overlay"></div>
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="pulse-dot"></span> Licensed & Trusted Pharmacy in New Delhi
+                    </div>
+                    <h1 class="hero-title">Your Trusted Delhi Pharmacy, Delivered Today.</h1>
+                    <p class="hero-subtitle">Get 100% genuine prescription medicines and health supplements delivered to your doorstep in Delhi NCR within hours. No hassle, just care.</p>
+                    
+                    <div class="hero-actions-container">
+                        <a href="#upload" class="btn btn-primary btn-shadow btn-hover-effect">
+                            <i class="fa-solid fa-file-prescription"></i> Upload Prescription
+                        </a>
+                        <a href="#catalog" class="btn btn-secondary btn-hover-effect">
+                            <i class="fa-solid fa-prescription-bottle-medical"></i> Browse Catalog
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">15 Min</span>
+                            <span class="stat-label">Pharmacist Verification</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number">Same-Day</span>
+                            <span class="stat-label">Express Delivery in Delhi</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Genuine Medicines</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Hero Highlight Card -->
+                <div class="hero-card-container">
+                    <div class="hero-glass-card">
+                        <h3 class="card-title"><i class="fa-solid fa-bolt text-teal"></i> Express Checkout</h3>
+                        <p class="card-desc">Search and add items instantly to check out in seconds. We deliver across Central, South, West, North, and East Delhi.</p>
+                        
+                        <div class="hero-search-shortcut">
+                            <input type="text" id="heroSearchInput" placeholder="Type paracetamol, vitamin c...">
+                            <button id="heroSearchBtn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                        </div>
+                        
+                        <div class="popular-tags">
+                            <span class="tag-title">Popular:</span>
+                            <button class="popular-search-tag">Paracetamol</button>
+                            <button class="popular-search-tag">Vitamins</button>
+                            <button class="popular-search-tag">Bp Monitor</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Features Grid -->
+        <section class="features-section">
+            <div class="section-container">
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                        <h4 class="feature-title">Delhi-Wide Express Delivery</h4>
+                        <p class="feature-desc">Fast same-day delivery in Connaught Place, Dwarka, Saket, Rohini, Laxmi Nagar, and more.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <h4 class="feature-title">100% Genuine Guarantee</h4>
+                        <p class="feature-desc">We buy directly from authorized distributors. Every medicine comes with a valid GST invoice.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-user-doctor"></i></div>
+                        <h4 class="feature-title">Certified Pharmacists</h4>
+                        <p class="feature-desc">Your prescription is checked and verified by licensed pharmacists before packing.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-wallet"></i></div>
+                        <h4 class="feature-title">Flexible Payments</h4>
+                        <p class="feature-desc">Pay on delivery using Cash, UPI (GPay, PhonePe, Paytm), or online with card/netbanking.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Prescription Upload Section -->
+        <section class="upload-section" id="upload">
+            <div class="section-container upload-grid-container">
+                <div class="upload-info">
+                    <span class="section-tag">Quick Order</span>
+                    <h2 class="section-title">Have a Prescription? Upload Here</h2>
+                    <p class="section-desc">Don't waste time typing out individual medicine names. Just take a clear picture of your prescription, upload it, and our team will prepare your order. We will call you within 15 minutes to confirm the medicines and prices.</p>
+                    
+                    <ul class="upload-benefits">
+                        <li><i class="fa-solid fa-circle-check"></i> 100% secure and confidential data privacy</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Free consulting calls with certified pharmacists</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Easy addition of OTC/Wellness items on the call</li>
+                    </ul>
+
+                    <div class="storefront-card">
+                        <div class="store-img-wrapper">
+                            <img src="assets/storefront_view.png" alt="DelhiRx Pharmacy Storefront" class="store-image">
+                        </div>
+                        <div class="store-info-box">
+                            <h5>Our Physical Outlet</h5>
+                            <p>Connaught Place, New Delhi. Visit us for store pickups and flat 15% discount on OTC products!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="upload-card">
+                    <div class="upload-card-header">
+                        <h4>Upload prescription & order</h4>
+                        <p>File formats supported: JPG, PNG, PDF (Max 5MB)</p>
+                    </div>
+                    
+                    <form id="prescriptionUploadForm">
+                        <div class="drag-drop-zone" id="dragDropZone">
+                            <input type="file" id="prescriptionFileInput" accept=".jpg,.jpeg,.png,.pdf" style="display: none;">
+                            <div class="drop-content" id="dropContent">
+                                <img src="assets/upload_ill.png" alt="Upload Icon" class="upload-ill-img">
+                                <p class="drag-text">Drag & drop your prescription file here or <span>browse files</span></p>
+                                <span class="drag-subtext">Supports scans, photos and electronic prescriptions</span>
+                            </div>
+                            <!-- Upload Preview State -->
+                            <div class="file-preview-state" id="filePreviewState" style="display: none;">
+                                <div class="file-info-row">
+                                    <i class="fa-solid fa-file-image file-type-icon" id="previewIcon"></i>
+                                    <div class="file-meta">
+                                        <span class="file-name-label" id="previewFileName">prescription.jpg</span>
+                                        <span class="file-size-label" id="previewFileSize">1.2 MB</span>
+                                    </div>
+                                    <button type="button" class="remove-file-btn" id="removeFileBtn"><i class="fa-solid fa-trash-can"></i></button>
+                                </div>
+                                <div class="upload-progress-container" id="uploadProgressContainer" style="display: none;">
+                                    <div class="upload-progress-bar" id="uploadProgressBar" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="uploaderName">Full Name <span class="required">*</span></label>
+                                <input type="text" id="uploaderName" placeholder="Enter your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="uploaderPhone">Mobile Number <span class="required">*</span></label>
+                                <div class="input-phone-container">
+                                    <span class="phone-prefix">+91</span>
+                                    <input type="tel" id="uploaderPhone" placeholder="Enter 10-digit number" pattern="[0-9]{10}" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="uploaderAddress">Delivery Address in Delhi NCR <span class="required">*</span></label>
+                            <textarea id="uploaderAddress" rows="3" placeholder="Flat No, Building, Street, Area Name" required></textarea>
+                        </div>
+
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="uploaderPincode">Delhi Pincode <span class="required">*</span></label>
+                                <input type="text" id="uploaderPincode" placeholder="e.g. 110001" pattern="110[0-9]{3}" maxlength="6" required>
+                                <span class="pincode-note">Service restricted to Delhi NCR (110xxx)</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="uploadNotes">Special Instructions (Optional)</label>
+                                <input type="text" id="uploadNotes" placeholder="e.g. Call before delivery, add Volini gel">
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block btn-hover-effect" id="submitPrescriptionBtn">
+                            <i class="fa-solid fa-cloud-arrow-up"></i> Confirm Order via Prescription
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Medicine Catalog Section -->
+        <section class="catalog-section" id="catalog">
+            <div class="section-container">
+                <div class="catalog-header-row">
+                    <div>
+                        <span class="section-tag">Direct Purchase</span>
+                        <h2 class="section-title">Shop Medicines & Supplements</h2>
+                        <p class="section-desc">Browse our collection of fast-selling prescription medicines, over-the-counter wellness products, and devices.</p>
+                    </div>
+                    <div class="catalog-search-wrapper">
+                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                        <input type="text" id="catalogSearchInput" placeholder="Filter medicines inside catalog...">
+                    </div>
+                </div>
+
+                <!-- Categories Grid and Products Grid -->
+                <div class="catalog-layout">
+                    <!-- Sidebar Filters -->
+                    <aside class="catalog-sidebar">
+                        <h4 class="sidebar-title">Categories</h4>
+                        <div class="category-list" id="categoryFilterContainer">
+                            <button class="category-btn active" data-category="all">
+                                <i class="fa-solid fa-border-all"></i> All Products <span class="category-count" id="count-all">0</span>
+                            </button>
+                            <button class="category-btn" data-category="prescription">
+                                <i class="fa-solid fa-file-prescription"></i> Prescription Required <span class="category-count" id="count-prescription">0</span>
+                            </button>
+                            <button class="category-btn" data-category="wellness">
+                                <i class="fa-solid fa-leaf"></i> Wellness & Vitamins <span class="category-count" id="count-wellness">0</span>
+                            </button>
+                            <button class="category-btn" data-category="dailycare">
+                                <i class="fa-solid fa-pump-soap"></i> Daily & Personal Care <span class="category-count" id="count-dailycare">0</span>
+                            </button>
+                            <button class="category-btn" data-category="devices">
+                                <i class="fa-solid fa-heart-pulse"></i> Medical Devices <span class="category-count" id="count-devices">0</span>
+                            </button>
+                        </div>
+                        
+                        <div class="sidebar-promo-card">
+                            <div class="sidebar-promo-icon"><i class="fa-solid fa-gift"></i></div>
+                            <h5>First Order Offer!</h5>
+                            <p>Use code <strong>DELHIRX50</strong> to get flat ₹50 OFF on orders above ₹400.</p>
+                        </div>
+                    </aside>
+
+                    <!-- Medicine Grid -->
+                    <div class="catalog-grid-wrapper">
+                        <!-- Active Filters Feedback -->
+                        <div class="active-filters-row" id="activeFiltersRow" style="display: none;">
+                            <span class="active-filter-text" id="activeFilterText">Showing: All Products</span>
+                            <button class="clear-filters-btn" id="clearFiltersBtn">Reset Filters</button>
+                        </div>
+
+                        <!-- Main Medicine Grid -->
+                        <div class="medicine-grid" id="medicineGrid">
+                            <!-- Dynamically generated cards via JS -->
+                        </div>
+
+                        <!-- No Results State -->
+                        <div class="no-results-state" id="noResultsState" style="display: none;">
+                            <i class="fa-solid fa-box-open empty-icon"></i>
+                            <h4>No medicines found</h4>
+                            <p>We couldn't find matches for "<span id="searchedTerm"></span>". You can request us to source it for you, or upload a prescription.</p>
+                            <div class="no-results-actions">
+                                <a href="#upload" class="btn btn-primary btn-sm">Upload Prescription</a>
+                                <a href="https://wa.me/919876543210?text=Hi%20DelhiRx,%20I%20couldn't%20find%20a%20medicine%20on%20your%20website..." target="_blank" class="btn btn-secondary btn-sm"><i class="fa-brands fa-whatsapp"></i> Ask on WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Store Location and Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="section-container contact-grid-container">
+                <div class="contact-card">
+                    <span class="section-tag">Locate Us</span>
+                    <h2 class="section-title">Visit Our Outlets</h2>
+                    <p class="section-desc">Drop by our physical store in Central Delhi for direct purchases, expert pharmacist consultations, and flat 15% discount on health supplements.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="contact-text">
+                                <strong>DelhiRx Main Branch</strong>
+                                <p>Shop 12, G-Block, Outer Circle, Connaught Place, New Delhi - 110001 (Opposite Metro Gate 3)</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-clock"></i></div>
+                            <div class="contact-text">
+                                <strong>Opening Hours</strong>
+                                <p>Mon - Sun: 8:00 AM - 11:00 PM (Emergency Delivery available 24/7)</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="contact-text">
+                                <strong>Phone & WhatsApp Support</strong>
+                                <p>Phone: +91 011 4567 8901<br>WhatsApp: +91 98765 43210</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="contact-text">
+                                <strong>Email Support</strong>
+                                <p>support@delhirxpharmacy.com, orders@delhirxpharmacy.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Custom Stylized Interactive Map Card -->
+                <div class="map-card-container">
+                    <div class="map-card">
+                        <div class="map-mock" id="mapMock">
+                            <div class="map-grid-pattern"></div>
+                            <!-- Mock locations representing Delhi NCR -->
+                            <div class="map-marker cp active">
+                                <div class="marker-dot"></div>
+                                <div class="marker-pulse"></div>
+                                <div class="marker-label">CP Store (Main Outlet)</div>
+                            </div>
+                            <div class="map-marker saket">
+                                <div class="marker-dot"></div>
+                                <div class="marker-label">Saket Delivery Hub</div>
+                            </div>
+                            <div class="map-marker dwarka">
+                                <div class="marker-dot"></div>
+                                <div class="marker-label">Dwarka Delivery Hub</div>
+                            </div>
+                            <div class="map-marker rohini">
+                                <div class="marker-dot"></div>
+                                <div class="marker-label">Rohini Delivery Hub</div>
+                            </div>
+                            
+                            <!-- Custom Overlay controls -->
+                            <div class="map-controls">
+                                <button class="map-zoom-btn"><i class="fa-solid fa-plus"></i></button>
+                                <button class="map-zoom-btn"><i class="fa-solid fa-minus"></i></button>
+                            </div>
+                            
+                            <!-- Address Floating Card -->
+                            <div class="map-floating-card">
+                                <h6>Delivery Coverage</h6>
+                                <p class="coverage-status"><i class="fa-solid fa-circle-check text-green"></i> Delivering to all Delhi PIN codes</p>
+                                <span class="delivery-stat"><i class="fa-solid fa-clock"></i> Avg Delivery Time: <b>2 Hours</b></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="section-container footer-content-grid">
+            <div class="footer-brand-section">
+                <a href="#" class="logo footer-logo">
+                    <div class="logo-icon"><i class="fa-solid fa-house-medical-circle-check"></i></div>
+                    <div class="logo-text">
+                        <span class="brand-name">DelhiRx</span>
+                        <span class="brand-subtext">Pharmacy</span>
+                    </div>
+                </a>
+                <p class="footer-desc">DelhiRx Pharmacy is a licensed retail pharmacy based in Connaught Place, New Delhi. We are committed to providing 100% genuine medicines, rapid home delivery, and expert pharmaceutical advice to the Delhi community.</p>
+                <div class="footer-social-links">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me/919876543210" target="_blank" aria-label="WhatsApp Support"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-link-group">
+                <h5 class="footer-group-title">Quick Links</h5>
+                <ul class="footer-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#catalog">Shop Medicines</a></li>
+                    <li><a href="#upload">Upload Prescription</a></li>
+                    <li><a href="#contact">Find Store / Location</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-link-group">
+                <h5 class="footer-group-title">Service Areas</h5>
+                <ul class="footer-links">
+                    <li><a href="#catalog">Central Delhi (CP, Karol Bagh)</a></li>
+                    <li><a href="#catalog">South Delhi (Saket, GK, Hauz Khas)</a></li>
+                    <li><a href="#catalog">West Delhi (Dwarka, Rajouri Garden)</a></li>
+                    <li><a href="#catalog">North & East Delhi (Rohini, Laxmi Nagar)</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-link-group">
+                <h5 class="footer-group-title">Safety & Terms</h5>
+                <div class="license-info">
+                    <span class="license-number">DL License No: <b>DL-12345-RX</b></span>
+                    <span class="license-number">GSTIN: <b>07AAAAA1111A1Z1</b></span>
+                    <p class="terms-note">Note: Prescription medicines require a valid prescription from a registered medical practitioner prior to delivery.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-copyright-bar">
+            <div class="section-container copyright-container">
+                <p>&copy; 2026 DelhiRx Pharmacy. All rights reserved. Designed with ❤️ for Delhi, India.</p>
+                <div class="copyright-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Refund Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Drawer (Right Side-slide) -->
+    <div class="cart-backdrop" id="cartBackdrop"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-drawer-header">
+            <h4><i class="fa-solid fa-shopping-bag"></i> Your Shopping Bag (<span id="cartTotalItemsCount">0</span>)</h4>
+            <button class="cart-drawer-close" id="cartDrawerCloseBtn" aria-label="Close Cart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        
+        <!-- Cart Items Container -->
+        <div class="cart-drawer-body">
+            <!-- Empty Cart State -->
+            <div class="empty-cart-state" id="emptyCartState">
+                <i class="fa-solid fa-basket-shopping empty-cart-icon"></i>
+                <h5>Your shopping bag is empty</h5>
+                <p>Add products from our medicine catalog or upload a prescription to order.</p>
+                <a href="#catalog" class="btn btn-primary btn-sm" id="emptyCartCatalogBtn">Browse Medicines</a>
+            </div>
+            
+            <!-- Cart Items List -->
+            <div class="cart-items-list" id="cartItemsList" style="display: none;">
+                <!-- Dynamically generated cart item rows -->
+            </div>
+        </div>
+
+        <!-- Cart Summary Footer -->
+        <div class="cart-drawer-footer" id="cartDrawerFooter" style="display: none;">
+            <div class="promo-code-box">
+                <div class="promo-input-row">
+                    <input type="text" id="promoCodeInput" placeholder="Enter coupon (DELHIRX50)">
+                    <button class="apply-promo-btn" id="applyPromoBtn">Apply</button>
+                </div>
+                <div class="promo-status-msg" id="promoStatusMsg"></div>
+            </div>
+            
+            <div class="cart-price-breakdown">
+                <div class="price-row">
+                    <span>Subtotal:</span>
+                    <span id="cartSubtotalValue">₹0</span>
+                </div>
+                <div class="price-row text-green" id="cartDiscountRow" style="display: none;">
+                    <span>Discount Applied:</span>
+                    <span id="cartDiscountValue">-₹0</span>
+                </div>
+                <div class="price-row">
+                    <span>Delivery Charges:</span>
+                    <span id="cartDeliveryCharges">₹40</span>
+                </div>
+                <div class="price-row delivery-free-tip" id="freeDeliveryTip">
+                    <span>Add ₹<strong id="freeDeliveryLeft">120</strong> more for FREE delivery</span>
+                </div>
+                <div class="price-row total-row">
+                    <span>Grand Total:</span>
+                    <span id="cartTotalValue">₹0</span>
+                </div>
+            </div>
+
+            <div class="cart-actions-grid">
+                <button class="btn btn-primary checkout-btn" id="checkoutBtn"><i class="fa-solid fa-credit-card"></i> Proceed to Checkout</button>
+                <button class="btn btn-success whatsapp-checkout-btn" id="whatsappCheckoutBtn"><i class="fa-brands fa-whatsapp"></i> Order on WhatsApp</button>
+            </div>
+            <p class="secure-checkout-label"><i class="fa-solid fa-lock"></i> Secure checkout with genuine medical invoice</p>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="checkout-modal-backdrop" id="checkoutModalBackdrop"></div>
+    <div class="checkout-modal" id="checkoutModal">
+        <button class="checkout-modal-close" id="checkoutModalCloseBtn" aria-label="Close Checkout"><i class="fa-solid fa-xmark"></i></button>
+        <div class="checkout-modal-content">
+            
+            <!-- Checkout Form Section -->
+            <div id="checkoutFormContainer">
+                <h3 class="checkout-modal-title"><i class="fa-solid fa-truck-ramp-box text-teal"></i> Delivery Details</h3>
+                <p class="checkout-modal-subtitle">Deliveries will be dispatched from our Connaught Place store.</p>
+                
+                <form id="checkoutDetailsForm">
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label for="checkoutName">Recipient Name <span class="required">*</span></label>
+                            <input type="text" id="checkoutName" placeholder="Enter recipient name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="checkoutPhone">Mobile Number <span class="required">*</span></label>
+                            <div class="input-phone-container">
+                                <span class="phone-prefix">+91</span>
+                                <input type="tel" id="checkoutPhone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="checkoutAddress">Delivery Address in Delhi NCR <span class="required">*</span></label>
+                        <textarea id="checkoutAddress" rows="2" placeholder="House/Flat No, Block, Street/Society Name, Locality" required></textarea>
+                    </div>
+
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label for="checkoutPincode">Delhi PIN Code <span class="required">*</span></label>
+                            <input type="text" id="checkoutPincode" placeholder="e.g. 110001" pattern="110[0-9]{3}" maxlength="6" required>
+                            <span class="input-note">Service restricted to Delhi NCR (110xxx)</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="checkoutInstructions">Delivery Notes (Optional)</label>
+                            <input type="text" id="checkoutInstructions" placeholder="e.g. Leave at gate, ring bell">
+                        </div>
+                    </div>
+
+                    <div class="payment-method-selector">
+                        <label class="section-label">Payment Method</label>
+                        <div class="payment-options-grid">
+                            <label class="payment-option-card active" id="payCodCard">
+                                <input type="radio" name="paymentMethod" value="COD" checked style="display: none;">
+                                <div class="payment-option-icon"><i class="fa-solid fa-money-bill-wave"></i></div>
+                                <span>Cash / UPI on Delivery</span>
+                            </label>
+                            <label class="payment-option-card" id="payOnlineCard">
+                                <input type="radio" name="paymentMethod" value="Online" style="display: none;">
+                                <div class="payment-option-icon"><i class="fa-solid fa-qrcode"></i></div>
+                                <span>UPI QR / Netbanking</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="checkout-summary-bar">
+                        <span>Items: <strong id="checkoutItemsCount">0</strong></span>
+                        <span>Amount Payable: <strong id="checkoutGrandTotal">₹0</strong></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block btn-hover-effect" id="placeOrderSubmitBtn">
+                        <i class="fa-solid fa-circle-check"></i> Place Order (₹<span id="placeOrderAmount">0</span>)
+                    </button>
+                </form>
+            </div>
+
+            <!-- Checkout Success State -->
+            <div id="checkoutSuccessContainer" style="display: none;">
+                <div class="success-checkmark-wrapper">
+                    <div class="success-checkmark">
+                        <div class="check-icon">
+                            <span class="icon-line line-tip"></span>
+                            <span class="icon-line line-long"></span>
+                            <div class="icon-circle"></div>
+                            <div class="icon-fix"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <h3 class="success-title">Order Placed Successfully!</h3>
+                <p class="success-desc">Thank you for your order! Your order reference is <strong id="successOrderRef">#DRX-48291</strong>. Our pharmacy team will verify the details and dispatch your package shortly.</p>
+                
+                <div class="success-details-card">
+                    <div class="success-row">
+                        <span>Delivery To:</span>
+                        <span id="successName">John Doe</span>
+                    </div>
+                    <div class="success-row">
+                        <span>Contact:</span>
+                        <span id="successPhone">+91 9876543210</span>
+                    </div>
+                    <div class="success-row">
+                        <span>Address:</span>
+                        <span id="successAddress" class="text-right">CP, Delhi</span>
+                    </div>
+                    <div class="success-row border-top">
+                        <span>Amount Paid/COD:</span>
+                        <span id="successAmount">₹450</span>
+                    </div>
+                </div>
+
+                <div class="success-action-buttons">
+                    <button class="btn btn-primary btn-sm" id="closeSuccessBtn">Back to Shopping</button>
+                    <a href="#" class="btn btn-success btn-sm" id="trackWhatsAppBtn" target="_blank">
+                        <i class="fa-brands fa-whatsapp"></i> Chat with Pharmacist
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Notification Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Link Logic Script -->
+    <script src="app.js"></script>
+</body>
+</html>
